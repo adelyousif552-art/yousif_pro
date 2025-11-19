@@ -1,0 +1,100 @@
+p,a,h1,h2,h3,h4,h5,h6,span{
+   
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+
+
+}
+.nav-bg{
+    background-color: #3A497B;
+}
+.navbar .nav-item a.nav-link,.navbar .navbar-brand {
+    color: #FFFFFF;
+    transition: all 0.5s;
+}
+.navbar{
+    margin-top: 150px;
+}
+.navbar .nav-item a.nav-link:hover{
+    color: #1280B3;
+}
+body{
+    background-image: linear-gradient(#282c31ee),url(../images/wraper.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: top top;
+}
+.inner button{
+    background-color: #4A6792;
+    transition: all 0.5s;
+}
+.inner:hover button{
+    background-color: #0D6EFD;
+}
+.inner{
+    transition: all 0.5s;
+    
+   
+    
+}
+.inner:hover{
+    transform: scale(1.1);
+}
+.inner .layer{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.244);
+    transition: all 0.5s;
+}
+.inner:hover .layer{
+    opacity: 0;
+}
+.details_span{
+    background-color: #0DCAF0;
+    font-size: 12px;
+    font-weight: bold;
+    color: black;
+}
+.btn_details{
+    border: 2px solid #FFC107;
+    transition: all 0.5s;
+    color: white;
+}
+.btn:hover{
+    background-color: #FFC107;
+}
+.details{
+    background-color: #27282B;
+}
+.inner p{
+    font-size: 14px;
+   
+   
+}
+.inner h6{
+    font-size: 10px;
+}
+.loader {
+    width: 48px;
+    height: 48px;
+    border: 5px solid #FFF;
+    border-bottom-color: #FF3D00;
+    border-radius: 50%;
+    display: inline-block;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+    }
+
+    @keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+    } 
+    
+
+
